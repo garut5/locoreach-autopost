@@ -191,7 +191,8 @@
     "price-info-in-ai",
     "closure-announcement",
     "busy-season-prep",
-    "gbp-indoor-streetview"
+    "gbp-indoor-streetview",
+    "review-quote-on-site"
   ],
   "reel": [
     "average-spend",
@@ -345,7 +346,8 @@
     "price-info-in-ai",
     "closure-announcement",
     "busy-season-prep",
-    "gbp-indoor-streetview"
+    "gbp-indoor-streetview",
+    "review-quote-on-site"
   ],
   "carousel:ig_story": [
     "shop-photos",
@@ -405,7 +407,8 @@
     "price-info-in-ai",
     "closure-announcement",
     "busy-season-prep",
-    "gbp-indoor-streetview"
+    "gbp-indoor-streetview",
+    "review-quote-on-site"
   ],
   "carousel:threads": [
     "shop-photos",
@@ -465,6 +468,7 @@
     "price-info-in-ai",
     "closure-announcement",
     "busy-season-prep",
-    "gbp-indoor-streetview"
+    "gbp-indoor-streetview",
+    "review-quote-on-site"
   ]
 }
