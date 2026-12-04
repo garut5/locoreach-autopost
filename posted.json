@@ -199,7 +199,8 @@
     "review-quote-on-site",
     "multilingual-site-structure",
     "shoene-subsidy",
-    "salon-ai-counseling"
+    "salon-ai-counseling",
+    "review-summary-in-ai"
   ],
   "reel": [
     "average-spend",
@@ -361,7 +362,8 @@
     "review-quote-on-site",
     "multilingual-site-structure",
     "shoene-subsidy",
-    "salon-ai-counseling"
+    "salon-ai-counseling",
+    "review-summary-in-ai"
   ],
   "carousel:ig_story": [
     "shop-photos",
@@ -425,7 +427,8 @@
     "review-quote-on-site",
     "multilingual-site-structure",
     "shoene-subsidy",
-    "salon-ai-counseling"
+    "salon-ai-counseling",
+    "review-summary-in-ai"
   ],
   "carousel:threads": [
     "shop-photos",
@@ -489,6 +492,7 @@
     "review-quote-on-site",
     "multilingual-site-structure",
     "shoene-subsidy",
-    "salon-ai-counseling"
+    "salon-ai-counseling",
+    "review-summary-in-ai"
   ]
 }
