@@ -206,7 +206,8 @@
     "review-summary-in-ai",
     "ai-inventory-forecast",
     "labor-insurance-update",
-    "gbp-description"
+    "gbp-description",
+    "fire-safety-manager"
   ],
   "reel": [
     "average-spend",
@@ -376,7 +377,8 @@
     "review-summary-in-ai",
     "ai-inventory-forecast",
     "labor-insurance-update",
-    "gbp-description"
+    "gbp-description",
+    "fire-safety-manager"
   ],
   "carousel:ig_story": [
     "shop-photos",
@@ -444,7 +446,8 @@
     "review-summary-in-ai",
     "ai-inventory-forecast",
     "labor-insurance-update",
-    "gbp-description"
+    "gbp-description",
+    "fire-safety-manager"
   ],
   "carousel:threads": [
     "shop-photos",
@@ -512,6 +515,7 @@
     "review-summary-in-ai",
     "ai-inventory-forecast",
     "labor-insurance-update",
-    "gbp-description"
+    "gbp-description",
+    "fire-safety-manager"
   ]
 }
