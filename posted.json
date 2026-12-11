@@ -212,7 +212,8 @@
     "gbp-description",
     "fire-safety-manager",
     "website-photo-rights",
-    "food-hygiene-license-renewal"
+    "food-hygiene-license-renewal",
+    "year-end-tax-adjustment"
   ],
   "reel": [
     "average-spend",
@@ -388,7 +389,8 @@
     "gbp-description",
     "fire-safety-manager",
     "website-photo-rights",
-    "food-hygiene-license-renewal"
+    "food-hygiene-license-renewal",
+    "year-end-tax-adjustment"
   ],
   "carousel:ig_story": [
     "shop-photos",
@@ -459,7 +461,8 @@
     "gbp-description",
     "fire-safety-manager",
     "website-photo-rights",
-    "food-hygiene-license-renewal"
+    "food-hygiene-license-renewal",
+    "year-end-tax-adjustment"
   ],
   "carousel:threads": [
     "shop-photos",
@@ -530,6 +533,7 @@
     "gbp-description",
     "fire-safety-manager",
     "website-photo-rights",
-    "food-hygiene-license-renewal"
+    "food-hygiene-license-renewal",
+    "year-end-tax-adjustment"
   ]
 }
