@@ -216,7 +216,8 @@
     "website-photo-rights",
     "food-hygiene-license-renewal",
     "year-end-tax-adjustment",
-    "gbp-service-area"
+    "gbp-service-area",
+    "ai-customer-recording"
   ],
   "reel": [
     "average-spend",
@@ -395,7 +396,8 @@
     "website-photo-rights",
     "food-hygiene-license-renewal",
     "year-end-tax-adjustment",
-    "gbp-service-area"
+    "gbp-service-area",
+    "ai-customer-recording"
   ],
   "carousel:ig_story": [
     "shop-photos",
@@ -468,7 +470,8 @@
     "website-photo-rights",
     "food-hygiene-license-renewal",
     "year-end-tax-adjustment",
-    "gbp-service-area"
+    "gbp-service-area",
+    "ai-customer-recording"
   ],
   "carousel:threads": [
     "shop-photos",
@@ -541,6 +544,7 @@
     "website-photo-rights",
     "food-hygiene-license-renewal",
     "year-end-tax-adjustment",
-    "gbp-service-area"
+    "gbp-service-area",
+    "ai-customer-recording"
   ]
 }
