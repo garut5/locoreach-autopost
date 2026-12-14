@@ -218,7 +218,8 @@
     "food-hygiene-license-renewal",
     "year-end-tax-adjustment",
     "gbp-service-area",
-    "ai-customer-recording"
+    "ai-customer-recording",
+    "ai-search-brand-name"
   ],
   "reel": [
     "average-spend",
@@ -400,7 +401,8 @@
     "food-hygiene-license-renewal",
     "year-end-tax-adjustment",
     "gbp-service-area",
-    "ai-customer-recording"
+    "ai-customer-recording",
+    "ai-search-brand-name"
   ],
   "carousel:ig_story": [
     "shop-photos",
@@ -474,7 +476,8 @@
     "food-hygiene-license-renewal",
     "year-end-tax-adjustment",
     "gbp-service-area",
-    "ai-customer-recording"
+    "ai-customer-recording",
+    "ai-search-brand-name"
   ],
   "carousel:threads": [
     "shop-photos",
@@ -548,6 +551,7 @@
     "food-hygiene-license-renewal",
     "year-end-tax-adjustment",
     "gbp-service-area",
-    "ai-customer-recording"
+    "ai-customer-recording",
+    "ai-search-brand-name"
   ]
 }
