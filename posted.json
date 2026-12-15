@@ -220,7 +220,8 @@
     "year-end-tax-adjustment",
     "gbp-service-area",
     "ai-customer-recording",
-    "ai-search-brand-name"
+    "ai-search-brand-name",
+    "review-account-name"
   ],
   "reel": [
     "average-spend",
@@ -404,7 +405,8 @@
     "year-end-tax-adjustment",
     "gbp-service-area",
     "ai-customer-recording",
-    "ai-search-brand-name"
+    "ai-search-brand-name",
+    "review-account-name"
   ],
   "carousel:ig_story": [
     "shop-photos",
@@ -479,7 +481,8 @@
     "year-end-tax-adjustment",
     "gbp-service-area",
     "ai-customer-recording",
-    "ai-search-brand-name"
+    "ai-search-brand-name",
+    "review-account-name"
   ],
   "carousel:threads": [
     "shop-photos",
@@ -554,6 +557,7 @@
     "year-end-tax-adjustment",
     "gbp-service-area",
     "ai-customer-recording",
-    "ai-search-brand-name"
+    "ai-search-brand-name",
+    "review-account-name"
   ]
 }
