@@ -328,7 +328,8 @@
     "year-end-tax-adjustment",
     "gbp-service-area",
     "ai-customer-recording",
-    "ai-search-brand-name"
+    "ai-search-brand-name",
+    "review-account-name"
   ],
   "carousel:ig_feed": [
     "shop-photos",
