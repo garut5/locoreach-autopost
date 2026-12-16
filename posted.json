@@ -331,7 +331,8 @@
     "gbp-service-area",
     "ai-customer-recording",
     "ai-search-brand-name",
-    "review-account-name"
+    "review-account-name",
+    "subsidy-consultant-fee"
   ],
   "carousel:ig_feed": [
     "shop-photos",
