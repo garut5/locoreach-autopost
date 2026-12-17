@@ -224,7 +224,8 @@
     "ai-customer-recording",
     "ai-search-brand-name",
     "review-account-name",
-    "subsidy-consultant-fee"
+    "subsidy-consultant-fee",
+    "contact-form-privacy"
   ],
   "reel": [
     "average-spend",
@@ -412,7 +413,8 @@
     "ai-customer-recording",
     "ai-search-brand-name",
     "review-account-name",
-    "subsidy-consultant-fee"
+    "subsidy-consultant-fee",
+    "contact-form-privacy"
   ],
   "carousel:ig_story": [
     "shop-photos",
@@ -489,7 +491,8 @@
     "ai-customer-recording",
     "ai-search-brand-name",
     "review-account-name",
-    "subsidy-consultant-fee"
+    "subsidy-consultant-fee",
+    "contact-form-privacy"
   ],
   "carousel:threads": [
     "shop-photos",
@@ -566,6 +569,7 @@
     "ai-customer-recording",
     "ai-search-brand-name",
     "review-account-name",
-    "subsidy-consultant-fee"
+    "subsidy-consultant-fee",
+    "contact-form-privacy"
   ]
 }
