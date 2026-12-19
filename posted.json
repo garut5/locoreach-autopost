@@ -228,7 +228,8 @@
     "review-account-name",
     "subsidy-consultant-fee",
     "contact-form-privacy",
-    "shop-site-copyright"
+    "shop-site-copyright",
+    "shop-closing-procedure"
   ],
   "reel": [
     "average-spend",
@@ -420,7 +421,8 @@
     "review-account-name",
     "subsidy-consultant-fee",
     "contact-form-privacy",
-    "shop-site-copyright"
+    "shop-site-copyright",
+    "shop-closing-procedure"
   ],
   "carousel:ig_story": [
     "shop-photos",
@@ -499,7 +501,8 @@
     "review-account-name",
     "subsidy-consultant-fee",
     "contact-form-privacy",
-    "shop-site-copyright"
+    "shop-site-copyright",
+    "shop-closing-procedure"
   ],
   "carousel:threads": [
     "shop-photos",
@@ -578,6 +581,7 @@
     "review-account-name",
     "subsidy-consultant-fee",
     "contact-form-privacy",
-    "shop-site-copyright"
+    "shop-site-copyright",
+    "shop-closing-procedure"
   ]
 }
