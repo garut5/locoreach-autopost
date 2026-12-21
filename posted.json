@@ -230,7 +230,8 @@
     "subsidy-consultant-fee",
     "contact-form-privacy",
     "shop-site-copyright",
-    "shop-closing-procedure"
+    "shop-closing-procedure",
+    "gbp-food-ordering-link"
   ],
   "reel": [
     "average-spend",
@@ -424,7 +425,8 @@
     "subsidy-consultant-fee",
     "contact-form-privacy",
     "shop-site-copyright",
-    "shop-closing-procedure"
+    "shop-closing-procedure",
+    "gbp-food-ordering-link"
   ],
   "carousel:ig_story": [
     "shop-photos",
@@ -504,7 +506,8 @@
     "subsidy-consultant-fee",
     "contact-form-privacy",
     "shop-site-copyright",
-    "shop-closing-procedure"
+    "shop-closing-procedure",
+    "gbp-food-ordering-link"
   ],
   "carousel:threads": [
     "shop-photos",
@@ -584,6 +587,7 @@
     "subsidy-consultant-fee",
     "contact-form-privacy",
     "shop-site-copyright",
-    "shop-closing-procedure"
+    "shop-closing-procedure",
+    "gbp-food-ordering-link"
   ]
 }
