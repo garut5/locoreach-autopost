@@ -232,7 +232,8 @@
     "contact-form-privacy",
     "shop-site-copyright",
     "shop-closing-procedure",
-    "gbp-food-ordering-link"
+    "gbp-food-ordering-link",
+    "ai-shop-manual"
   ],
   "reel": [
     "average-spend",
@@ -428,7 +429,8 @@
     "contact-form-privacy",
     "shop-site-copyright",
     "shop-closing-procedure",
-    "gbp-food-ordering-link"
+    "gbp-food-ordering-link",
+    "ai-shop-manual"
   ],
   "carousel:ig_story": [
     "shop-photos",
@@ -509,7 +511,8 @@
     "contact-form-privacy",
     "shop-site-copyright",
     "shop-closing-procedure",
-    "gbp-food-ordering-link"
+    "gbp-food-ordering-link",
+    "ai-shop-manual"
   ],
   "carousel:threads": [
     "shop-photos",
@@ -590,6 +593,7 @@
     "contact-form-privacy",
     "shop-site-copyright",
     "shop-closing-procedure",
-    "gbp-food-ordering-link"
+    "gbp-food-ordering-link",
+    "ai-shop-manual"
   ]
 }
