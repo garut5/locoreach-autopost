@@ -117,7 +117,8 @@
     "shop-site-copyright",
     "shop-closing-procedure",
     "gbp-food-ordering-link",
-    "ai-shop-manual"
+    "ai-shop-manual",
+    "ai-crawler-log"
   ],
   "carousel": [
     "average-spend",
