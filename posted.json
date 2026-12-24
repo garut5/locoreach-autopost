@@ -236,7 +236,8 @@
     "shop-closing-procedure",
     "gbp-food-ordering-link",
     "ai-shop-manual",
-    "ai-crawler-log"
+    "ai-crawler-log",
+    "gbp-short-name"
   ],
   "reel": [
     "average-spend",
@@ -436,7 +437,8 @@
     "shop-closing-procedure",
     "gbp-food-ordering-link",
     "ai-shop-manual",
-    "ai-crawler-log"
+    "ai-crawler-log",
+    "gbp-short-name"
   ],
   "carousel:ig_story": [
     "shop-photos",
@@ -519,7 +521,8 @@
     "shop-closing-procedure",
     "gbp-food-ordering-link",
     "ai-shop-manual",
-    "ai-crawler-log"
+    "ai-crawler-log",
+    "gbp-short-name"
   ],
   "carousel:threads": [
     "shop-photos",
@@ -602,6 +605,7 @@
     "shop-closing-procedure",
     "gbp-food-ordering-link",
     "ai-shop-manual",
-    "ai-crawler-log"
+    "ai-crawler-log",
+    "gbp-short-name"
   ]
 }
