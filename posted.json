@@ -118,7 +118,8 @@
     "shop-closing-procedure",
     "gbp-food-ordering-link",
     "ai-shop-manual",
-    "ai-crawler-log"
+    "ai-crawler-log",
+    "gbp-short-name"
   ],
   "carousel": [
     "average-spend",
