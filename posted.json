@@ -240,7 +240,8 @@
     "ai-shop-manual",
     "ai-crawler-log",
     "gbp-short-name",
-    "subsidy-keizoku-plan"
+    "subsidy-keizoku-plan",
+    "website-maintenance-scope"
   ],
   "reel": [
     "average-spend",
@@ -444,7 +445,8 @@
     "ai-shop-manual",
     "ai-crawler-log",
     "gbp-short-name",
-    "subsidy-keizoku-plan"
+    "subsidy-keizoku-plan",
+    "website-maintenance-scope"
   ],
   "carousel:ig_story": [
     "shop-photos",
@@ -529,7 +531,8 @@
     "ai-shop-manual",
     "ai-crawler-log",
     "gbp-short-name",
-    "subsidy-keizoku-plan"
+    "subsidy-keizoku-plan",
+    "website-maintenance-scope"
   ],
   "carousel:threads": [
     "shop-photos",
@@ -614,6 +617,7 @@
     "ai-shop-manual",
     "ai-crawler-log",
     "gbp-short-name",
-    "subsidy-keizoku-plan"
+    "subsidy-keizoku-plan",
+    "website-maintenance-scope"
   ]
 }
