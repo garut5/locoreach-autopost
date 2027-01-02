@@ -244,7 +244,8 @@
     "gbp-short-name",
     "subsidy-keizoku-plan",
     "website-maintenance-scope",
-    "ai-chatbot-on-site"
+    "ai-chatbot-on-site",
+    "review-staff-name"
   ],
   "reel": [
     "average-spend",
@@ -452,7 +453,8 @@
     "gbp-short-name",
     "subsidy-keizoku-plan",
     "website-maintenance-scope",
-    "ai-chatbot-on-site"
+    "ai-chatbot-on-site",
+    "review-staff-name"
   ],
   "carousel:ig_story": [
     "shop-photos",
@@ -539,7 +541,8 @@
     "gbp-short-name",
     "subsidy-keizoku-plan",
     "website-maintenance-scope",
-    "ai-chatbot-on-site"
+    "ai-chatbot-on-site",
+    "review-staff-name"
   ],
   "carousel:threads": [
     "shop-photos",
@@ -626,6 +629,7 @@
     "gbp-short-name",
     "subsidy-keizoku-plan",
     "website-maintenance-scope",
-    "ai-chatbot-on-site"
+    "ai-chatbot-on-site",
+    "review-staff-name"
   ]
 }
