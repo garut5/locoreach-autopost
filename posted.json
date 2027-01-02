@@ -363,7 +363,8 @@
     "gbp-short-name",
     "subsidy-keizoku-plan",
     "website-maintenance-scope",
-    "ai-chatbot-on-site"
+    "ai-chatbot-on-site",
+    "review-staff-name"
   ],
   "carousel:ig_feed": [
     "shop-photos",
